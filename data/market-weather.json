@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:04:24.125Z",
+  "updatedAt": "2026-12-15T10:26:21.629Z",
   "source": {
     "market": "Yahoo Finance chart API"
   },
@@ -44,6 +44,8 @@
       97.839,
       98.52
     ],
-    "source": "Yahoo Finance chart API"
+    "source": "Yahoo Finance chart API",
+    "stale": true,
+    "error": "429 Too Many Requests for https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=1d"
   }
 }
