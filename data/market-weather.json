@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:28:03.584Z",
+  "updatedAt": "2026-12-17T01:52:11.777Z",
   "source": {
     "market": "Yahoo Finance chart API"
   },
@@ -41,8 +41,7 @@
       100,
       100.694,
       99.459,
-      98.386,
-      99.851
+      98.386
     ],
     "source": "Yahoo Finance chart API"
   }
